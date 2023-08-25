@@ -7,6 +7,7 @@
 - [常见问题](#user-content-常见问题)
 - [nat连通性](#user-content-nat连通性)
 - [更新日志](#user-content-更新日志)
+- [其他](#user-content-其他)
 ---
 ## 详细
 [![github](https://img.shields.io/badge/Github-Openp2p%20Launcher-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/tree/mc)
@@ -68,6 +69,15 @@
 - 理论支持免登录联联机
 - 操作简单
 ---
+## 其他
+- littleskin皮肤站<br>
+  [![pcl2](https://img.shields.io/badge/link-littleskin-Green?logo=minetest)](https://littleskin.cn)
+- pcl2下载地址<br>
+ [![pcl2](https://img.shields.io/badge/link-PCL2-Green?logo=windows)](https://afdian.net/p/0164034c016c11ebafcb52540025c377)
+- HMCL下载地址<br>
+ [![HMCL](https://img.shields.io/badge/link-HMCL-Green?logo=windows)](https://hmcl.huangyuhui.net/download/)
+- BakaXL下载地址<br>
+ [![BakaXL](https://img.shields.io/badge/link-BakaXL-Green?logo=windows)](https://www.bakaxl.com/)
 ---
 发病ing
 ## 爱门！！
