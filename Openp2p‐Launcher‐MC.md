@@ -11,7 +11,7 @@
 ## 详细
 [![github](https://img.shields.io/badge/Github-Openp2p%20Launcher-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/tree/mc)
 [![在b站关注我](https://img.shields.io/badge/bilibili-%E4%B9%96%E6%BC%8F%E6%96%97-pink?logo=bilibili&logoColor=#00A1D6)](https://space.bilibili.com/496960407)<br>
-世界直接出现在局域网，无需输入服务器地址，本程序基于[openp2p](https://github.com/openp2p-cn/openp2p)，本质为自动生成openp2p的配置文件，使用公共账户简化其使用，添加针对mc的功能，本程序开源，使用c++编写<br>
+这是一款p2p的mc联机工具，世界直接出现在局域网，无需输入服务器地址，本程序基于[openp2p](https://github.com/openp2p-cn/openp2p)，本质为自动生成openp2p的配置文件，使用公共账户简化其使用，添加针对mc的功能，本程序开源，使用c++编写<br>
 直连的连通性依赖于nat类型，具体条件见下面的[nat连通性](#user-content-nat连通性),使用用户**多**的时候不满足条件的也可以连上（中转） 仅直连条件下可以达到**理论最低**延迟<br>
 查毒报告：[微步沙箱](https://s.threatbook.com/report/file/36a2ae4807d9eb58c35241ff64b4e724b6e7c9f5ef59b1c9bc35cf601588d925) *看起来被360报毒了（悲）*<br>
 使用方法根据提示输入即可，记得要**回车**。遇到问题可进群询问`873968900` <br>
