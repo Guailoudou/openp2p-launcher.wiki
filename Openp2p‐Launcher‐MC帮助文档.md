@@ -1,0 +1,90 @@
+# Openp2p-Launcher-MC帮助文档
+---
+## 目录
+- [详细](#user-content-详细)
+- [下载地址](#user-content-下载地址)
+- [使用方法](#user-content-使用方法05)
+- [常见问题](#user-content-常见问题)
+- [nat连通性](#user-content-nat连通性)
+- [更新日志](#user-content-更新日志)
+---
+## 详细
+[![github](https://img.shields.io/badge/Github-Openp2p%20Launcher-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/tree/mc)
+[![在b站关注我](https://img.shields.io/badge/bilibili-%E4%B9%96%E6%BC%8F%E6%96%97-pink?logo=bilibili&logoColor=#00A1D6)](https://space.bilibili.com/496960407)<br>
+世界直接出现在局域网，无需输入服务器地址，本程序基于[openp2p](https://github.com/openp2p-cn/openp2p)，本质为自动生成openp2p的配置文件，使用公共账户简化其使用，添加针对mc的功能，本程序开源，使用c++编写<br>
+直连的连通性依赖于nat类型，具体条件见下面的[nat连通性](#user-content-nat连通性),使用用户**多**的时候不满足条件的也可以连上（中转） 仅直连条件下可以达到**理论最低**延迟<br>
+查毒报告：[微步沙箱](https://s.threatbook.com/report/file/36a2ae4807d9eb58c35241ff64b4e724b6e7c9f5ef59b1c9bc35cf601588d925) *看起来被360报毒了（悲）*<br>
+使用方法根据提示输入即可，记得要**回车**。遇到问题可进群询问`873968900` <br>
+[视频演示](https://www.bilibili.com/video/BV11P411a7dH/)<br>
+## 下载地址
+- mc专用版<br>
+ [Download-0.5.4.4win-x64](https://gld.lanzoul.com/i0mWe167d60j)<br>
+ [Download-0.5.4.4win-x86](https://gld.lanzoul.com/iiPly167d6gf)<br>
+ 注意系统位数x86和x64，一般是**x64**
+- 其他版本<br>
+  [Download-0.6.2win-x64](https://gld.lanzoul.com/icL0614z09ej)
+- nat类型测试工具<br>
+  [Download](https://gld.lanzoul.com/itZPD14z08qf)
+## 使用方法（0.5）
+被连接的输入**0**然后**回车**即可,然后把你的**uuid**和**游戏端口**发给要连接的人<br>
+连接的，输入**1**然后输入**对方uuid**和游戏**对外开放的端口**,连接成功后程序会显示连接成功，直接通过局域网进入即可。
+<br><br>
+**请不要把你的uuid随便发给不认识的人**，可能存在计算机被入侵的可能，不小心泄露uuid了可以通过删除bin文件夹重置uuid
+## 常见问题
+1. 程序显示`sever not online`表示正在连接，如果只出现这个代表可能存在其他问题（往下看），连接成功后会有连接成功的提示。
+2. 程序显示`**** offline, it will auto reconnect when peer node online`说明对方程序未启动，请让他输入0启动，如果已经确保启动了请重新启动。
+3. 联机mc请使用0.5的版本，世界会直接出现在局域网，请程序连续显示**连接成功**后再连接
+4. 游戏显示`登入失败，无效的会话`：正版验证问题(房主登录了一般就不会出现)，都使用外置登录或加联机模组关闭验证即可（个人推荐外置登录，还能加载皮肤披风）
+5. 直连可行性受nat类型影响，为p2p连接，无中间服务器，具体见下面表格
+6. 程序显示`ERROR dial tcp 127.0.0.1:*****: connectex:****** No connection could be made because the targ machine actively refused it.`游戏的对外端口不存在或无法访问，检查对方输的端口或重启mc重新获取端口即可
+7. 3大运营商（电信 移动 联通）以外的运营商可以放弃尝试了，其他运营商（广电）基本都是nat4
+7. 更多常见问题等你来反馈
+
+## nat连通性
+**优化手段**：可以通过在路由器/光猫开启upnp功能，以及设置DMZ主机的方式提高nat环境（光猫需要超级管理员账户密码）<br>
+测试程序下载和软件在一起<br>
+![使用方法](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/nattype.png)
+|nat类型|nat值|
+|---|---|
+|Full cone NAT（全锥形NAT）|nat1|
+|Port Restricted Cone NAT（端口受限锥形NAT）|nat2|
+|Restricted Cone NAT（地址受限锥形NAT）|nat3|
+|Symetric NAT（对称NAT）|nat4|
+
+|nat值|nat1|nat2|nat3|nat4|
+|---|---|---|---|---|
+|nat1|✔️|✔️|✔️|✔️|
+|nat2|✔️|✔️|✔️|✖️|
+|nat3|✔️|✔️|✖️|✖️|
+|nat4|✔️|✖️|✖️|✖️|
+- ✔️代表可以建立直连
+## 更新日志
+> 之后的写这里，之前的懒得搬过来了
+### 2023-8-23
+- 现在有了支持x86的版本
+### 0.5版本功能
+- 0.5.3.4同步了openp2p版本到3.10.3(更新版本需要删除以前的bin/openp2p文件)
+- 世界直接出现在局域网，无需输入服务器地址
+- 理论支持免登录联联机
+- 操作简单
+---
+---
+发病ing
+## 爱门！！
+> 某一日，祂从天坠落&#9834;<br>
+  人们抬头仰望，于是看见了星空&#9834;<br>
+  星月送来神的女儿，她愿成为人的伴侣&#9834;<br>
+  长风化作她的轺车，四海落成她的园圃&#9834;鸟雀衔来善的种子，百花编织爱的颂歌&#9834;<br>
+  她便是这样降生于世，行于大地，与人类一同长大，与世界一起发芽&#9834;<br>
+  而今，终焉之时将至&#9834;<br>
+  而今，归去之时已至&#9834;<br>
+  就此告别吧，美丽的世界&#9834;<br>
+  此后，将有群星闪耀，因为我如今来过&#9834;<br>
+  此后，将有百花绽放，因为我从未离去&#9834;<br>
+  请将我的箭、我的花、与我的爱，织成新生的种子，带向那枯萎的大地&#9834;<br>
+  然后，便让它开出永恒而无瑕的…人性之华吧&#9834;<br>
+  我名为爱莉希雅&#9834;<br>
+  最初的律者，人之律者&#9834;<br>
+  ![爱莉希雅](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/bh3ali.png)
+---
+©2023 guailoudou
