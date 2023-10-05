@@ -22,8 +22,8 @@
 [视频演示](https://www.bilibili.com/video/BV11P411a7dH/)<br>
 ## 下载地址
 - mc专用版<br>
- [Download-0.5.5.2win-x64](https://gld.lanzoul.com/i2kYm17i33wf)<br>
- [Download-0.5.5.2win-x86](https://gld.lanzoul.com/id81u17i3qij)<br>
+ [Download-0.5.5.3win-x64](https://gld.lanzoul.com/isLkR1atvxyj)<br>
+ [Download-0.5.5.3win-x86](https://gld.lanzoul.com/irZBi1atvyqh)<br>
  注意系统位数x86和x64，一般是**x64**<br>遇到问题可进群询问`873968900`（QQ）
 - 其他版本（**玩mc不要下这个，这个版本不推荐使用，如果有其他连接需求可直接使用openp2p**）<br>
   [Download-0.6.2win-x64](https://gld.lanzoul.com/icL0614z09ej)
@@ -67,6 +67,10 @@
 - ✔️代表可以建立直连，✖️不代表一定连不上，仅连接时间可能较长
 ## 更新日志
 > 之后的写这里，之前的懒得搬过来了
+### 2023-10-5 v0.5.5.3
+- 修复了一个陈年的，几乎没触发过的bug
+- 添加了部分可被推送openp2p更新的功能（未完成）
+- 学Java去~ 计划之后用Java再写一次，终极目标直接写成mod集成在mc（~画大饼~） 
 ### 2023-9-5 v0.5.5.2
 - 同步了openp2p版本到3.10.9，连接成功率大大提升，升级请删除bin文件夹内的openp2p文件
 - 增加了个小提示
