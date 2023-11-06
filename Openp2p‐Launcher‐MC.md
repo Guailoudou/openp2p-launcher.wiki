@@ -15,15 +15,17 @@
 [![在b站关注我](https://img.shields.io/badge/bilibili-%E4%B9%96%E6%BC%8F%E6%96%97-pink?logo=bilibili&logoColor=#00A1D6)](https://space.bilibili.com/496960407)<br>
 这是一款p2p的mc联机工具，世界直接出现在局域网，无需输入服务器地址，本程序基于[openp2p](https://github.com/openp2p-cn/openp2p)，本质为自动生成openp2p的配置文件，使用公共账户简化其使用，添加针对mc的功能，本程序开源，使用c++编写<br>
 直连的连通性依赖于nat类型，具体条件见下面的[nat连通性](#user-content-nat连通性),使用用户**多**的时候不满足条件的也可以连上（中转） 仅直连条件下可以达到**理论最低**延迟<br>
-查毒报告：[微步沙箱](https://s.threatbook.com/report/file/36a2ae4807d9eb58c35241ff64b4e724b6e7c9f5ef59b1c9bc35cf601588d925) *看起来被360报毒了（悲）*<br>
-使用方法根据提示输入即可，记得要**回车**。遇到问题可进群询问`873968900`（QQ） <br>
+查毒报告：[微步沙箱](https://s.threatbook.com/report/file/873f7188199c2ba2c90911b29e51f684d9848d1498a0b7f54230ef02bcdb3e79) <br>
+使用方法根据提示输入即可，记得要**回车**。遇到问题可进群询问`873968900`（QQ）另外群内我开了个原版1.20.2的长期生存[服务器](server)，欢迎来玩～ <br>
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 [视频演示](https://www.bilibili.com/video/BV11P411a7dH/)<br>
+网上看到的，觉得说得很对~
+![警告](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/tw.png)
 ## 下载地址
 - mc专用版<br>
- [Download-0.5.5.3win-x64](https://gld.lanzoul.com/isLkR1atvxyj)<br>
- [Download-0.5.5.3win-x86](https://gld.lanzoul.com/irZBi1atvyqh)<br>
+ [Download-0.5.6.0win-x64](https://gld.lanzoul.com/ihsxg1dxgvrc)<br>
+ [Download-0.5.6.0win-x86](https://gld.lanzoul.com/i1RPL1dxgvaf)<br>
  注意系统位数x86和x64，一般是**x64**<br>遇到问题可进群询问`873968900`（QQ）
 - 其他版本（**玩mc不要下这个，这个版本不推荐使用，如果有其他连接需求可直接使用openp2p**）<br>
   [Download-0.6.2win-x64](https://gld.lanzoul.com/icL0614z09ej)
@@ -37,9 +39,9 @@
 <br>
 **请不要把你的uuid随便发给不认识的人**，可能存在计算机被入侵的可能，不小心泄露uuid了可以通过删除bin文件夹重置uuid
 ## 常见问题
-1. 程序显示`sever not online`表示正在连接，如果只出现这个代表可能存在其他问题（往下看），连接成功后会有连接成功的提示。
+1. 程序显示`连接中`表示正在连接，如果只出现这个代表可能存在其他问题（往下看），连接成功后会有连接成功的提示（sever not online的话你版本老了）。
 2. 程序显示`**** offline, it will auto reconnect when peer node online`说明对方程序未启动，请让他输入0启动，如果已经确保启动了请重新启动，或检查uuid是否输入正确。
-3. 联机mc请使用0.5的版本，世界会直接出现在局域网，请程序连续显示**连接成功**后再连接，这是mc专业版。
+3. 联机mc请使用0.5的版本，世界会直接出现在局域网，请程序连续显示**连接成功**后再连接，这是mc专用版。
 4. 游戏显示`登入失败，无效的会话`：正版验证问题(房主登录了一般就不会出现)，都使用外置登录或加联机模组关闭验证即可（个人推荐外置登录，还能加载皮肤披风,联机模组在新版本中貌似失效了）
 5. 直连可行性受nat类型影响，为p2p连接，无中间服务器，具体见下面表格
 6. 程序显示`连接成功`但游戏进来显示`连接超时`：检查端口有没有输入错误，核对端口的准确性
@@ -67,6 +69,11 @@
 - ✔️代表可以建立直连，✖️不代表一定连不上，仅连接时间可能较长
 ## 更新日志
 > 之后的写这里，之前的懒得搬过来了
+### 2023-11-6 v0.5.6.0
+- 去除了模式2，以快捷方式替代
+- 现在使用模式1连接后会自动生成一个快捷方式在同目录，快捷方式的路径后部可以直接更改端口，使用快捷方式打开，免输入参数
+- 去除了反复的`连接成功`，`连接中`的提示
+- 增加了程序图标，版本信息等
 ### 2023-10-5 v0.5.5.3
 - 修复了一个陈年的，几乎没触发过的bug
 - 添加了部分可被推送openp2p更新的功能（未完成）
