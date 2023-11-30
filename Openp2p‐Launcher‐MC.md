@@ -20,24 +20,21 @@
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 [视频演示](https://www.bilibili.com/video/BV11P411a7dH/)<br>
-网上看到的，觉得说得很对~
-![警告](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/tw.png)
 ## 下载地址
-- mc专用版<br>
- [Download-0.5.6.0win-x64](https://gld.lanzoul.com/ihsxg1dxgvrc)<br>
- [Download-0.5.6.0win-x86](https://gld.lanzoul.com/i1RPL1dxgvaf)<br>
- 注意系统位数x86和x64，一般是**x64**<br>遇到问题可进群询问`873968900`（QQ）
-- 其他版本（**玩mc不要下这个，这个版本不推荐使用，如果有其他连接需求可直接使用openp2p**）<br>
-  [Download-0.6.2win-x64](https://gld.lanzoul.com/icL0614z09ej)
+- [Download](https://github.com/Guailoudou/openp2p-launcher/releases)<br>
 - nat类型测试工具<br>
   [Download](https://gld.lanzoul.com/itZPD14z08qf)
 ## 使用方法（0.5）
 被连接的输入**0**然后**回车**即可,然后把你的**uuid**和**游戏端口**发给要连接的人<br>
 连接的，输入**1**然后输入**对方uuid**和游戏**对外开放的端口**,连接成功后程序会显示连接成功，直接通过局域网进入即可。
 <br>
-![jyw](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/jyw.png)
+使用1运行一次之后，会在同目录创建一个以uuid和端口命名的快捷方式，可以通过运行快捷方式快速启动，可以通过右键快捷方式->目标，修改尾部数字来修改端口号，uuid也可以在这里修改
 <br>
 **请不要把你的uuid随便发给不认识的人**，可能存在计算机被入侵的可能，不小心泄露uuid了可以通过删除bin文件夹重置uuid
+<br>
+![jyw](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/jyw.png)
+![link](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/link.png)
+
 ## 常见问题
 1. 程序显示`连接中`表示正在连接，如果只出现这个代表可能存在其他问题（往下看），连接成功后会有连接成功的提示（sever not online的话你版本老了）。
 2. 程序显示`**** offline, it will auto reconnect when peer node online`说明对方程序未启动，请让他输入0启动，如果已经确保启动了请重新启动，或检查uuid是否输入正确。
@@ -47,7 +44,9 @@
 6. 程序显示`连接成功`但游戏进来显示`连接超时`：检查端口有没有输入错误，核对端口的准确性
 6. 程序显示`ERROR dial tcp 127.0.0.1:*****: connectex:****** No connection could be made because the targ machine actively refused it.`游戏的对外端口不存在或无法访问，检查对方输的端口或重启mc重新获取端口即可
 7. 3大运营商（电信 移动 联通）以外的运营商可以放弃尝试了，其他运营商（广电）基本都是nat4
-7. 更多常见问题等你来反馈
+7. 更多常见问题等你来反馈<br>
+网上看到的，觉得说得很对~
+![网上看到的，觉得说得很对~](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/tw.png)
 
 ## nat连通性
 **优化手段**：可以通过在路由器/光猫开启upnp功能，以及设置DMZ主机的方式提高nat环境（光猫需要超级管理员账户密码）<br>
