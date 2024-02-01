@@ -6,29 +6,47 @@
 - [使用方法](#user-content-使用方法05)
 - [常见问题](#user-content-常见问题)
 - [nat连通性](#user-content-nat连通性)
+- [报毒问题](#user-content-报毒问题)
 - [更新日志](#user-content-更新日志)
 - [问题反馈](#user-content-问题反馈)
 - [其他](#user-content-其他)
 ---
 ## 详细
 [![github](https://img.shields.io/badge/Github-Openp2p%20Launcher-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/tree/mc)
+[![issues](https://img.shields.io/badge/Github-issues-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/issues)
 [![在b站关注我](https://img.shields.io/badge/bilibili-%E4%B9%96%E6%BC%8F%E6%96%97-pink?logo=bilibili&logoColor=#00A1D6)](https://space.bilibili.com/496960407)<br>
 这是一款p2p的mc联机工具，世界直接出现在局域网，无需输入服务器地址，本程序基于[openp2p](https://github.com/openp2p-cn/openp2p)，本质为自动生成openp2p的配置文件，使用公共账户简化其使用，添加针对mc的功能，本程序开源，使用c++编写<br>
 直连的连通性依赖于nat类型，具体条件见下面的[nat连通性](#user-content-nat连通性),使用用户**多**的时候不满足条件的也可以连上（中转） 仅直连条件下可以达到**理论最低**延迟<br>
-查毒报告：[微步沙箱](https://s.threatbook.com/report/file/873f7188199c2ba2c90911b29e51f684d9848d1498a0b7f54230ef02bcdb3e79) <br>
+查毒报告(内有行为分析，觉得不安全可以看看，文件已同步至0.5.6.3于2024-2-2上传)：<br>
+[微步沙箱 -x64](https://s.threatbook.com/report/file/c1a5f05f2d383506c0dcae99682b01fcca29f9033bdd92ccbb91e4602465b78d)  <br>
+[微步沙箱 -x86](https://s.threatbook.com/report/file/493ed1b963b870d953c8818b9a565c5837043b81ead8286922a26f3ecc0c3cca)<br>
+--[报毒问题](#user-content-报毒问题)<br>
 使用方法根据提示输入即可，记得要**回车**。遇到问题可进群询问`873968900`（QQ）另外群内我开了个原版1.20.2的长期生存[服务器](server)，欢迎来玩～ <br>
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 **转发给别人软件请不要连bin文件夹一起转发**<br>
 [视频演示](https://www.bilibili.com/video/BV11P411a7dH/)<br>
 ## 下载地址
-- [Download](https://github.com/Guailoudou/openp2p-launcher/releases)<br>
-- nat类型测试工具<br>
-  [Download](https://gld.lanzoul.com/itZPD14z08qf)
+- mc专用版<br>
+MD5值可以通过cmd在文件目录运行`certutil -hashfile 文件名 MD5`查看
+
+|下载地址|MD5|
+|---|---|
+|[Download-0.5.6.3win-x64](https://gld.lanzoul.com/iMhnx1mzgo1a)|e3696937a3d4b1baff8bf8c65cb58dd8|
+|[Download-0.5.6.3win-x86](https://gld.lanzoul.com/i78cA1mzgo9i)|171a63253a52d0a953c25a4f0e60716e|
+ or<br>
+|[releases](https://github.com/Guailoudou/openp2p-launcher/releases)|注意系统位数x64容易报毒，可下x86<br>遇到问题可进群询问`873968900`（QQ）|
+|[Download](https://gld.lanzoul.com/itZPD14z08qf)|nat测试工具|
+|[Download签名文件](https://gld.lanzoul.com/iQiQ81mn6k1e)|买不起签名，自己签了一个，这个是安装签名到信任的工具，可以一点程度上降低报毒（效果不明显）|
+---
+- 其他版本（**玩mc不要下这个，这个版本不推荐使用，如果有其他连接需求可直接使用openp2p**）<br>
+  [Download-0.6.2win-x64](https://gld.lanzoul.com/icL0614z09ej)<br>
 ## 使用方法（0.5）
 被连接的输入**0**然后**回车**即可,然后把你的**uuid**和**游戏端口**发给要连接的人<br>
-连接的，输入**1**然后输入**对方uuid**和游戏**对外开放的端口**,连接成功后程序会显示连接成功，直接通过局域网进入即可。
+连接的，输入**1或2**（tcp1，udp2，mc，泰拉瑞亚用1，幻兽帕鲁类用2）然后输入**对方uuid**和游戏**对外开放的端口**,连接成功后程序会显示连接成功，直接通过局域网进入即可。<br>
+***连接端口默认为原端口-1，连接ip为 `127.0.0.1`***<br>
+**目前udp模式连接成功后暂没有成功提示，请自行判断** -> 出现`INFO LISTEN ON PORT udp:**** START`即为连接成功，使用`127.0.0.1:****`连接即可
 <br>
-使用1运行一次之后，会在同目录创建一个以uuid和端口命名的快捷方式，可以通过运行快捷方式快速启动，可以通过右键快捷方式->目标，修改尾部数字来修改端口号，uuid也可以在这里修改
+使用1或2运行一次之后，会在同目录创建一个以tcp udp uuid和端口命名的快捷方式，可以通过运行快捷方式快速启动，可以通过右键快捷方式->目标，修改尾部端口数字来修改端口号，uuid也可以在这里修改，0.5.6.2开始，最后加个1为udp隧道
 <br>
 **请不要把你的uuid随便发给不认识的人**，可能存在计算机被入侵的可能，不小心泄露uuid了可以通过删除bin文件夹重置uuid
 <br>
@@ -36,22 +54,22 @@
 ![link](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/link.png)
 
 ## 常见问题
-1. 程序显示`连接中`表示正在连接，如果只出现这个代表可能存在其他问题（往下看），连接成功后会有连接成功的提示（sever not online的话你版本老了）。
-2. 程序显示`**** offline, it will auto reconnect when peer node online`说明对方程序未启动，请让他输入0启动，如果已经确保启动了请重新启动，或检查uuid是否输入正确。
-3. 联机mc请使用0.5的版本，世界会直接出现在局域网，请程序连续显示**连接成功**后再连接，这是mc专用版。
+1. 程序显示`**** offline, it will auto reconnect when peer node online`说明对方程序未启动，请让他输入0启动，如果已经确保启动了请重新启动，或检查uuid是否输入正确。
+2. 联机mc请使用0.5的版本，**连接成功**后世界会直接出现在局域网，这是mc专用版。
 4. 游戏显示`登入失败，无效的会话`：正版验证问题(房主登录了一般就不会出现)，都使用外置登录或加联机模组关闭验证即可（个人推荐外置登录，还能加载皮肤披风,联机模组在新版本中貌似失效了）
 5. 直连可行性受nat类型影响，为p2p连接，无中间服务器，具体见下面表格
 6. 程序显示`连接成功`但游戏进来显示`连接超时`：检查端口有没有输入错误，核对端口的准确性
 6. 程序显示`ERROR dial tcp 127.0.0.1:*****: connectex:****** No connection could be made because the targ machine actively refused it.`游戏的对外端口不存在或无法访问，检查对方输的端口或重启mc重新获取端口即可
-7. 3大运营商（电信 移动 联通）以外的运营商可以放弃尝试了，其他运营商（广电）基本都是nat4
-7. 更多常见问题等你来反馈<br>
+7. 3大运营商（电信 移动 联通）以外的运营商可以放弃尝试了，其他运营商（广电,长城...）基本都是nat4,流量充足可以考虑用流量,或者靠运气连上
+7. 连不上可以尝试参看这个教程进行nat类型优化 [如何提升NAT类型?](https://zhuanlan.zhihu.com/p/338917185)
+7. 更多常见问题等你来[反馈](#user-content-问题反馈)<br>
 网上看到的，觉得说得很对~
 ![网上看到的，觉得说得很对~](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/tw.png)
 
 ## nat连通性
 **优化手段**：可以通过在路由器/光猫开启upnp功能，以及设置DMZ主机的方式提高nat环境（光猫需要超级管理员账户密码）<br>
-测试程序下载和软件在一起<br>
-![使用方法](https://fastly.jsdelivr.net/gh/Guailoudou/urlimg@main/nattype.png)
+nat类型可在程序刚刚开始运行时看到，为`NATtype`（不太准）<br>
+连不上可以尝试参看这个教程进行nat类型优化 [如何提升NAT类型?](https://zhuanlan.zhihu.com/p/338917185)
 |nat类型|nat值|
 |---|---|
 |Full cone NAT（全锥形NAT）|nat1|
@@ -66,8 +84,27 @@
 |nat3|✔️|✔️|✖️|✖️|
 |nat4|✔️|✖️|✖️|✖️|
 - ✔️代表可以建立直连，✖️不代表一定连不上，仅连接时间可能较长
+## 报毒问题
+- 程序安全无毒，程序完全开源，但因为没有软件代码证书，所以非常容易报毒（就输出个hello world放其他人电脑上都报毒）
+- 系统自带安全程序报毒：<br>
+Windows安全中心->病毒和威胁防护->“病毒和威胁防护”设置->管理设置->排除项->添加或删除排除项->添加排除项->文件夹，然后选择存放程序的上一级文件夹<br>
+或安装火绒顶掉，火绒不报毒
+- 其他报毒：<br>
+我无其他杀毒软件，大体和上面一致，就是把放程序那个文件夹添加到信任或排除，或安装火绒顶掉，火绒不报毒<br>
+- 实在不行下x86（32位），这个报毒率低（我也不理解原理，代码一模一样）
 ## 更新日志
 > 之后的写这里，之前的懒得搬过来了
+### 2024-1-29 v0.5.6.3
+- 修复udp模式下连接成功后无中文提示的bug
+### 2024-1-22 v0.5.6.2
+- 添加模式2为udp隧道
+- 在新生成的快捷方式头部添加隧道类型（tcp/udp）与以前的兼容
+- 快捷方式目标最后面添加1为udp隧道
+- 支持了单udp连接，连接的快捷方式与以前的兼容（支持upd的游戏啦~）
+- 修改了本地端口规则为默认-1
+### 2023-11-30 v0.5.6.1
+- 修复部分情况下程序中文显示乱码的问题
+- 修复0模式下无法正确接收openp2p版本更新的问题
 ### 2023-11-6 v0.5.6.0
 - 去除了模式2，以快捷方式替代
 - 现在使用模式1连接后会自动生成一个快捷方式在同目录，快捷方式的路径后部可以直接更改端口，使用快捷方式打开，免输入参数
@@ -95,7 +132,7 @@
 ## 问题反馈
 - 遇到问题可入群反馈`873968900`
 - 也可以在这里提出你的建议
-[![wj](https://img.shields.io/badge/link-留言-Green?logo=task)](https://wj.qq.com/s2/8867316/71d4/)
+[![issues](https://img.shields.io/badge/Github-issues-Green?logo=github)](https://github.com/Guailoudou/openp2p-launcher/issues)
 ---
 ## 其他
 - littleskin皮肤站<br>
